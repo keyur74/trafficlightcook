@@ -1638,8 +1638,21 @@ section[id] {
 }
 
 @media (max-width: 768px) {
+  .header-inner {
+    gap: 10px;
+    min-height: 74px;
+  }
   .brand-logo img {
-    height: 44px;
+    height: 47px;
+  }
+  .saved-badge-btn {
+    padding: 6px 10px;
+    font-size: 0.74rem;
+    gap: 4px;
+  }
+  .mobile-toggle {
+    width: 38px;
+    height: 38px;
   }
   .nav-list,
   .header-actions .social-pills,
@@ -1705,6 +1718,9 @@ section[id] {
 }
 
 @media (max-width: 520px) {
+  .container {
+    padding: 0 16px;
+  }
   .hero-dots {
     font-size: 0.68rem;
     letter-spacing: 0.04em;
