@@ -322,6 +322,12 @@ section[id] {
   border-bottom: 1px solid var(--border);
 }
 
+.mobile-drawer-logo img {
+  height: 44px;
+  width: auto;
+  display: block;
+}
+
 .mobile-close {
   background: var(--sand);
   border: none;
