@@ -667,6 +667,13 @@ section[id] {
   aspect-ratio: 4 / 5;
   box-shadow: var(--shadow-lg);
   background: var(--sand);
+  cursor: grab;
+  user-select: none;
+  touch-action: pan-y;
+}
+
+.hero-slider-track:active {
+  cursor: grabbing;
 }
 
 .hero-slide {

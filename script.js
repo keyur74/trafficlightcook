@@ -66,6 +66,46 @@ document.addEventListener('DOMContentLoaded', () => {
 
     heroSlider.addEventListener('mouseenter', stopAuto);
     heroSlider.addEventListener('mouseleave', startAuto);
+
+    // Mouse drag & touch swipe support (forward & reverse)
+    const sliderTrack = document.getElementById('hero-slider-track');
+    if (sliderTrack) {
+      let startX = 0;
+      let isDragging = false;
+      let didDrag = false;
+
+      sliderTrack.addEventListener('dragstart', (e) => e.preventDefault());
+      sliderTrack.addEventListener('pointerdown', (e) => {
+        if (e.button !== 0 && e.pointerType === 'mouse') return;
+        startX = e.clientX;
+        isDragging = true;
+        didDrag = false;
+        stopAuto();
+        sliderTrack.setPointerCapture?.(e.pointerId);
+      });
+      sliderTrack.addEventListener('pointermove', (e) => {
+        if (!isDragging) return;
+        if (Math.abs(e.clientX - startX) > 10) didDrag = true;
+      });
+      const finishSwipe = (e) => {
+        if (!isDragging) return;
+        isDragging = false;
+        const deltaX = e.clientX - startX;
+        if (Math.abs(deltaX) > 40) {
+          showSlide(deltaX < 0 ? currentSlide + 1 : currentSlide - 1);
+        }
+        startAuto();
+      };
+      sliderTrack.addEventListener('pointerup', finishSwipe);
+      sliderTrack.addEventListener('pointercancel', finishSwipe);
+      sliderTrack.addEventListener('click', (e) => {
+        if (didDrag) {
+          e.preventDefault();
+          didDrag = false;
+        }
+      });
+    }
+
     startAuto();
   }
 
