@@ -1,0 +1,738 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Traffic Light Cook — Easy, Healthy, Plant-Based Recipes &amp; Tiny Health Habits</title>
+  <link rel="icon" type="image/jpeg" href="assets/favicon.jpg" />
+  <meta name="description" content="Demystify nutrition in the kitchen, find easy, healthy, plant-based recipes, and build tiny health habits with Garima Goel Lal — Living Energized." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Lato:wght@400;700&family=Lora:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body id="top">
+
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand-logo" aria-label="Traffic Light Cook Home">
+        <img src="assets/logo.png" alt="Traffic Light Cook" />
+      </a>
+
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="#trending">Recipes</a></li>
+          <li><a class="nav-link" href="https://trafficlightcook.com/ingredients-page/" target="_blank" rel="noopener">Ingredients</a></li>
+          <li><a class="nav-link" href="#wellness">Wellness</a></li>
+          <li><a class="nav-link" href="#about">About</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button class="saved-badge-btn" id="saved-filter-btn" type="button" aria-label="View saved recipes">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+          Saved (<span id="saved-count">0</span>)
+        </button>
+        <div class="social-pills">
+          <a class="social-pill" href="https://www.facebook.com/trafficlightcook/" target="_blank" rel="noopener" aria-label="Facebook">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14c-.326-.043-1.557-.14-2.857-.14C11.928 2 10 3.657 10 6.7v2.8H7v4h3V22h4v-8.5z"/></svg>
+          </a>
+          <a class="social-pill" href="https://www.instagram.com/trafficlightcook/" target="_blank" rel="noopener" aria-label="Instagram">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+          </a>
+          <a class="social-pill" href="https://www.pinterest.com/trafficlightcook/" target="_blank" rel="noopener" aria-label="Pinterest">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.48 2 2 6.48 2 12c0 4.24 2.65 7.86 6.39 9.29-.09-.78-.17-1.98.04-2.83.18-.77 1.22-5.17 1.22-5.17s-.31-.62-.31-1.54c0-1.45.84-2.53 1.88-2.53.89 0 1.32.67 1.32 1.47 0 .9-.57 2.24-.87 3.48-.25 1.04.52 1.88 1.54 1.88 1.85 0 3.27-1.95 3.27-4.76 0-2.49-1.79-4.23-4.34-4.23-2.96 0-4.69 2.22-4.69 4.51 0 .89.34 1.85.77 2.37.08.1.1.19.07.3-.08.32-.25 1.04-.29 1.18-.05.19-.15.23-.35.14-1.31-.61-2.13-2.52-2.13-4.06 0-3.31 2.4-6.35 6.93-6.35 3.64 0 6.46 2.59 6.46 6.06 0 3.62-2.28 6.53-5.45 6.53-1.06 0-2.06-.55-2.4-1.21l-.65 2.49c-.24.91-.88 2.05-1.31 2.75.99.31 2.04.47 3.13.47 5.52 0 10-4.48 10-10S17.52 2 12 2z"/></svg>
+          </a>
+        </div>
+        <a class="btn btn-primary header-cta" href="#subscribe">Subscribe</a>
+        <button class="mobile-toggle" id="mobile-toggle" type="button" aria-label="Open menu" aria-expanded="false">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-backdrop" id="mobile-backdrop"></div>
+  <aside class="mobile-drawer" id="mobile-drawer" aria-label="Mobile Navigation">
+    <div class="mobile-drawer-head">
+      <strong class="font-serif">Traffic Light Cook</strong>
+      <button class="mobile-close" id="mobile-close" type="button" aria-label="Close menu">&times;</button>
+    </div>
+    <a class="mobile-link" href="#trending">Recipes</a>
+    <a class="mobile-link" href="https://trafficlightcook.com/ingredients-page/" target="_blank" rel="noopener">Ingredients</a>
+    <a class="mobile-link" href="#wellness">Wellness</a>
+    <a class="mobile-link" href="#about">About Garima</a>
+    <a class="btn btn-primary" href="#subscribe" style="margin-top: 8px;">Subscribe Free</a>
+  </aside>
+
+  <div class="mobile-backdrop" id="saved-backdrop"></div>
+  <aside class="saved-drawer" id="saved-drawer" aria-label="Saved Recipes">
+    <div class="mobile-drawer-head">
+      <div>
+        <strong class="font-serif" style="font-size: 1.15rem;">My Saved Recipes</strong>
+        <div style="font-size: 0.8rem; color: var(--muted);">Saved in your browser for quick cooking</div>
+      </div>
+      <button class="mobile-close" id="saved-close" type="button" aria-label="Close saved recipes">&times;</button>
+    </div>
+    <div class="saved-list" id="saved-list"></div>
+    <div class="saved-empty" id="saved-empty">
+      <p>No saved recipes yet! Tap the <strong>&hearts;</strong> icon on any recipe card to bookmark your plant-based favorites here.</p>
+    </div>
+    <div class="saved-footer" id="saved-footer" hidden>
+      <button class="btn btn-outline" id="saved-clear-btn" type="button" style="width: 100%;">Clear All Saved</button>
+    </div>
+  </aside>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-split">
+        <div>
+          <div class="hero-dots">
+            <span class="tl-dot green"></span>
+            <span class="tl-dot yellow"></span>
+            <span class="tl-dot red"></span>
+            <span>Living Energized &bull; Plant-Based</span>
+          </div>
+          <h1>Demystify Nutrition in the <span style="color: var(--sage);">Kitchen</span></h1>
+          <p class="hero-sub">Find easy, healthy, plant-based global recipes and build tiny daily health habits that keep you living energized — simple, science-backed nutrition crafted by certified health &amp; nutrition coach <strong>Garima Goel Lal</strong>.</p>
+
+          <div class="hero-search-box">
+            <form class="hero-search-wrap" id="hero-search-form" role="search" autocomplete="off">
+              <input id="recipe-search-input" type="search" placeholder="Search Dal, Soup, Oats..." aria-label="Search Traffic Light Cook recipes" />
+              <button class="btn btn-primary" type="submit">Find Recipes</button>
+            </form>
+            <div class="search-dropdown" id="hero-search-results" role="listbox" aria-label="Recipe search results" hidden></div>
+          </div>
+
+          <div class="hero-quick-tags">
+            <a class="quick-pill" href="https://trafficlightcook.com/recipes/" target="_blank" rel="noopener">All Recipes</a>
+            <a class="quick-pill" href="https://trafficlightcook.com/breakfast-and-breads-recipes/" target="_blank" rel="noopener">Breakfast &amp; Breads</a>
+            <a class="quick-pill" href="https://trafficlightcook.com/lunch-or-dinner-recipes/" target="_blank" rel="noopener">Lunch or Dinner</a>
+            <a class="quick-pill" href="https://trafficlightcook.com/spring-recipes/" target="_blank" rel="noopener">Spring Recipes</a>
+            <a class="quick-pill" href="#desserts">Sugar-Free Desserts</a>
+          </div>
+        </div>
+
+        <div class="hero-slider" id="hero-slider" aria-label="Top 5 Most Viewed Plant-Based Recipes">
+          <div class="hero-slider-track" id="hero-slider-track">
+            <a class="hero-slide active" href="https://trafficlightcook.com/indian-red-lentil-spinach-dal-stovetop/" target="_blank" rel="noopener">
+              <img src="assets/red-lentil-dal.jpg" alt="Indian Red Lentil & Spinach Dal (Stovetop)" loading="eager" />
+              <div class="hero-slide-overlay">
+                <span class="hero-slide-cat">Protein-Rich Mains</span>
+                <h3>Indian Red Lentil &amp; Spinach Dal (Stovetop)</h3>
+                <span class="hero-slide-cta">View Recipe &rarr;</span>
+              </div>
+            </a>
+
+            <a class="hero-slide" href="https://trafficlightcook.com/glowing-green-smoothie-bowl/" target="_blank" rel="noopener">
+              <img src="assets/green-smoothie.jpg" alt="Glowing Green Smoothie Bowl" loading="eager" />
+              <div class="hero-slide-overlay">
+                <span class="hero-slide-cat">Breakfast &amp; Smoothies</span>
+                <h3>Glowing Green Smoothie Bowl</h3>
+                <span class="hero-slide-cta">View Recipe &rarr;</span>
+              </div>
+            </a>
+
+            <a class="hero-slide" href="https://trafficlightcook.com/energizing-celery-and-sweet-potato-soup-vegan/" target="_blank" rel="noopener">
+              <img src="assets/celery-soup.jpg" alt="Energizing Celery and Sweet Potato Soup (Vegan)" loading="eager" />
+              <div class="hero-slide-overlay">
+                <span class="hero-slide-cat">Nourishing Soups</span>
+                <h3>Energizing Celery and Sweet Potato Soup (Vegan)</h3>
+                <span class="hero-slide-cta">View Recipe &rarr;</span>
+              </div>
+            </a>
+
+            <a class="hero-slide" href="https://trafficlightcook.com/sesame-oat-energy-balls/" target="_blank" rel="noopener">
+              <img src="assets/energy-balls.jpg" alt="Sesame & Oat Energy Balls" loading="eager" />
+              <div class="hero-slide-overlay">
+                <span class="hero-slide-cat">Sugar-Free Snacks</span>
+                <h3>Sesame &amp; Oat Energy Balls</h3>
+                <span class="hero-slide-cta">View Recipe &rarr;</span>
+              </div>
+            </a>
+
+            <a class="hero-slide" href="https://trafficlightcook.com/digestive-radish-carrot-ginger-salad/" target="_blank" rel="noopener">
+              <img src="assets/radish-salad.jpg" alt="Digestive Radish, Carrot, Ginger salad with Tomatoes" loading="eager" />
+              <div class="hero-slide-overlay">
+                <span class="hero-slide-cat">Fresh Salads</span>
+                <h3>Digestive Radish, Carrot, Ginger salad with Tomatoes</h3>
+                <span class="hero-slide-cta">View Recipe &rarr;</span>
+              </div>
+            </a>
+          </div>
+
+          <div class="hero-slider-controls">
+            <button class="hero-slider-btn" id="hero-prev" type="button" aria-label="Previous featured recipe">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg>
+            </button>
+            <div class="hero-slider-dots" id="hero-dots" role="tablist" aria-label="Choose featured recipe">
+              <button class="hero-dot active" type="button" aria-label="Recipe 1" data-idx="0"></button>
+              <button class="hero-dot" type="button" aria-label="Recipe 2" data-idx="1"></button>
+              <button class="hero-dot" type="button" aria-label="Recipe 3" data-idx="2"></button>
+              <button class="hero-dot" type="button" aria-label="Recipe 4" data-idx="3"></button>
+              <button class="hero-dot" type="button" aria-label="Recipe 5" data-idx="4"></button>
+            </div>
+            <button class="hero-slider-btn" id="hero-next" type="button" aria-label="Next featured recipe">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-pad seasonal-section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">Seasonal Highlights</span>
+            <h2 class="heading">Celebrate nourishing seasonal flavors!</h2>
+            <p class="section-sub">Fresh, plant-forward favorites to brighten your week.</p>
+          </div>
+          <a class="inline-link" href="https://trafficlightcook.com/spring-recipes/" target="_blank" rel="noopener">Explore Seasonal Recipes &rarr;</a>
+        </div>
+
+        <div class="grid-4">
+          <a class="recipe-card" href="https://trafficlightcook.com/digestive-radish-carrot-ginger-salad/" target="_blank" rel="noopener">
+            <div class="recipe-thumb">
+              <img src="assets/radish-salad.jpg" alt="Digestive Radish, Carrot, Ginger salad with Tomatoes" loading="lazy" />
+              <span class="recipe-badge">Salad</span>
+              <button class="save-heart-btn" data-id="radish-salad" type="button" aria-label="Save recipe" aria-pressed="false">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+              </button>
+            </div>
+            <div class="recipe-body">
+              <h3>Digestive Radish, Carrot, Ginger salad with Tomatoes</h3>
+              <div class="recipe-meta-row"><span class="recipe-meta">View Recipe &rarr;</span></div>
+            </div>
+          </a>
+
+          <a class="recipe-card" href="https://trafficlightcook.com/mexican-7-layer-dip-vegan/" target="_blank" rel="noopener">
+            <div class="recipe-thumb">
+              <img src="assets/mexican-dip.jpg" alt="Mexican 7-Layer Dip (Vegan)" loading="lazy" />
+              <span class="recipe-badge">Vegan &bull; GF</span>
+              <button class="save-heart-btn" data-id="mexican-dip" type="button" aria-label="Save recipe" aria-pressed="false">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+              </button>
+            </div>
+            <div class="recipe-body">
+              <h3>Mexican 7-Layer Dip (Vegan)</h3>
+              <div class="recipe-meta-row"><span class="recipe-meta">View Recipe &rarr;</span></div>
+            </div>
+          </a>
+
+          <a class="recipe-card" href="https://trafficlightcook.com/creamy-walnut-thyme-mushrooms-on-toast/" target="_blank" rel="noopener">
+            <div class="recipe-thumb">
+              <img src="assets/walnut-mushrooms.jpg" alt="Creamy walnut thyme mushrooms (on a toast)" loading="lazy" />
+              <span class="recipe-badge">Comfort</span>
+              <button class="save-heart-btn" data-id="walnut-mushrooms" type="button" aria-label="Save recipe" aria-pressed="false">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+              </button>
+            </div>
+            <div class="recipe-body">
+              <h3>Creamy walnut thyme mushrooms (on a toast)</h3>
+              <div class="recipe-meta-row"><span class="recipe-meta">View Recipe &rarr;</span></div>
+            </div>
+          </a>
+
+          <a class="recipe-card" href="https://trafficlightcook.com/indian-red-lentil-spinach-dal-stovetop/" target="_blank" rel="noopener">
+            <div class="recipe-thumb">
+              <img src="assets/red-lentil-dal.jpg" alt="Indian Red Lentil & Spinach Dal (Stovetop)" loading="lazy" />
+              <span class="recipe-badge">Protein-Rich</span>
+              <button class="save-heart-btn" data-id="red-lentil-dal" type="button" aria-label="Save recipe" aria-pressed="false">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+              </button>
+            </div>
+            <div class="recipe-body">
+              <h3>Indian Red Lentil &amp; Spinach Dal (Stovetop)</h3>
+              <div class="recipe-meta-row"><span class="recipe-meta">View Recipe &rarr;</span></div>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="tl-guide-section" aria-label="Traffic Light Kitchen Philosophy">
+      <div class="container">
+        <div class="section-header centered" style="margin-bottom: 32px;">
+          <span class="eyebrow">The Traffic Light Method</span>
+          <h2 class="heading">How We Simplify Nutrition in Your Kitchen</h2>
+        </div>
+
+        <div class="tl-grid">
+          <a class="tl-card green" href="#trending" data-tl-filter="soups">
+            <div class="tl-pill"><span class="tl-dot green"></span> Green Light &bull; Everyday</div>
+            <h3>Whole Plant-Forward Foods</h3>
+            <p>Vibrant vegetables, lentils, leafy greens, herbs, and spices that nourish digestion, hormones, and steady daily energy.</p>
+            <span class="tl-card-link">Explore Everyday Meals &rarr;</span>
+          </a>
+          <a class="tl-card yellow" href="#trending" data-tl-filter="desserts">
+            <div class="tl-pill"><span class="tl-dot yellow"></span> Yellow Light &bull; Mindful</div>
+            <h3>Smart Swaps &amp; Treats</h3>
+            <p>Naturally sweetened desserts, healthy fats, and whole-grain breads enjoyed mindfully without refined sugar crashes.</p>
+            <span class="tl-card-link">Explore Smart Treats &rarr;</span>
+          </a>
+          <a class="tl-card red" href="#wellness">
+            <div class="tl-pill"><span class="tl-dot red"></span> Red Light &bull; Limit</div>
+            <h3>Skip Ultra-Processed</h3>
+            <p>Learn how to spot hidden trans fats, refined oils, and artificial additives — and replace them with effortless kitchen habits.</p>
+            <span class="tl-card-link">Read Nutrition Guides &rarr;</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-pad occasion-section" id="trending">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">Browse By Meal</span>
+            <h2 class="heading">Find Recipes for Every Occasion</h2>
+          </div>
+          <a class="inline-link" href="https://trafficlightcook.com/recipes/" target="_blank" rel="noopener">Full Recipe Index &rarr;</a>
+        </div>
+
+        <div class="grid-2" style="margin-bottom: 58px;">
+          <a class="occasion-card" href="https://trafficlightcook.com/breakfast-and-breads-recipes/" target="_blank" rel="noopener">
+            <div class="occasion-img">
+              <img src="assets/cat-breakfast.jpg" alt="Breakfast and Breads" loading="lazy" />
+            </div>
+            <div class="occasion-copy">
+              <span class="eyebrow">Morning Fuel</span>
+              <h3>Breakfast and Breads</h3>
+              <p>Energizing smoothies, wholesome oats, protein-rich poha, and gluten-free morning favorites.</p>
+              <span class="inline-link">Browse Breakfast &rarr;</span>
+            </div>
+          </a>
+
+          <a class="occasion-card" href="https://trafficlightcook.com/lunch-or-dinner-recipes/" target="_blank" rel="noopener">
+            <div class="occasion-img">
+              <img src="assets/cat-lunch.jpg" alt="Lunch or Dinner" loading="lazy" />
+            </div>
+            <div class="occasion-copy">
+              <span class="eyebrow">Everyday Meals</span>
+              <h3>Lunch or Dinner</h3>
+              <p>Nourishing dals, hearty bean burgers, vibrant salads, and comforting plant-based bowls.</p>
+              <span class="inline-link">Browse Mains &rarr;</span>
+            </div>
+          </a>
+        </div>
+
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">Reader Favorites</span>
+            <h2 class="heading">Trending Recipes</h2>
+          </div>
+        </div>
+
+        <div class="filter-tabs" role="tablist" aria-label="Filter trending recipes">
+          <button class="filter-tab active" type="button" data-cat="all">All Trending</button>
+          <button class="filter-tab" type="button" data-cat="soups">Soups &amp; Drinks</button>
+          <button class="filter-tab" type="button" data-cat="mains">Lunch &amp; Dinner</button>
+          <button class="filter-tab" type="button" data-cat="breakfast">Breakfast &amp; Smoothies</button>
+          <button class="filter-tab" type="button" data-cat="desserts">Desserts &amp; Snacks</button>
+        </div>
+
+        <div class="grid-4" id="trending-grid">
+          <a class="recipe-card" data-cats="soups" href="https://trafficlightcook.com/energizing-celery-and-sweet-potato-soup-vegan/" target="_blank" rel="noopener">
+            <div class="recipe-thumb">
+              <img src="assets/celery-soup.jpg" alt="Energizing Celery and Sweet Potato Soup (Vegan)" loading="lazy" />
+              <span class="recipe-badge">Vegan Soup</span>
+              <button class="save-heart-btn" data-id="celery-soup" type="button" aria-label="Save recipe" aria-pressed="false"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg></button>
+            </div>
+            <div class="recipe-body">
+              <h3>Energizing Celery and Sweet Potato Soup (Vegan)</h3>
+              <span class="recipe-meta">View Recipe &rarr;</span>
+            </div>
+          </a>
+
+          <a class="recipe-card" data-cats="soups,breakfast" href="https://trafficlightcook.com/beet-energy-juice/" target="_blank" rel="noopener">
+            <div class="recipe-thumb">
+              <img src="assets/beet-juice.jpg" alt="Beet Energy Juice" loading="lazy" />
+              <span class="recipe-badge">Energizer</span>
+              <button class="save-heart-btn" data-id="beet-juice" type="button" aria-label="Save recipe" aria-pressed="false"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg></button>
+            </div>
+            <div class="recipe-body">
+              <h3>Beet Energy Juice</h3>
+              <span class="recipe-meta">View Recipe &rarr;</span>
+            </div>
+          </a>
+
+          <a class="recipe-card" data-cats="mains" href="https://trafficlightcook.com/indian-red-lentil-spinach-dal-stovetop/" target="_blank" rel="noopener">
+            <div class="recipe-thumb">
+              <img src="assets/red-lentil-dal.jpg" alt="Indian Red Lentil & Spinach Dal (Stovetop)" loading="lazy" />
+              <span class="recipe-badge">Mains</span>
+              <button class="save-heart-btn" data-id="red-lentil-dal" type="button" aria-label="Save recipe" aria-pressed="false"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg></button>
+            </div>
+            <div class="recipe-body">
+              <h3>Indian Red Lentil &amp; Spinach Dal (Stovetop)</h3>
+              <span class="recipe-meta">View Recipe &rarr;</span>
+            </div>
+          </a>
+
+          <a class="recipe-card" data-cats="breakfast" href="https://trafficlightcook.com/glowing-green-smoothie-bowl/" target="_blank" rel="noopener">
+            <div class="recipe-thumb">
+              <img src="assets/green-smoothie.jpg" alt="Glowing Green Smoothie Bowl" loading="lazy" />
+              <span class="recipe-badge">Breakfast</span>
+              <button class="save-heart-btn" data-id="green-smoothie" type="button" aria-label="Save recipe" aria-pressed="false"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg></button>
+            </div>
+            <div class="recipe-body">
+              <h3>Glowing Green Smoothie Bowl</h3>
+              <span class="recipe-meta">View Recipe &rarr;</span>
+            </div>
+          </a>
+
+          <a class="recipe-card" data-cats="desserts" href="https://trafficlightcook.com/sesame-oat-energy-balls/" target="_blank" rel="noopener">
+            <div class="recipe-thumb">
+              <img src="assets/energy-balls.jpg" alt="Sesame & Oat Energy Balls" loading="lazy" />
+              <span class="recipe-badge">Sugar-Free</span>
+              <button class="save-heart-btn" data-id="energy-balls" type="button" aria-label="Save recipe" aria-pressed="false"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg></button>
+            </div>
+            <div class="recipe-body">
+              <h3>Sesame &amp; Oat Energy Balls</h3>
+              <span class="recipe-meta">View Recipe &rarr;</span>
+            </div>
+          </a>
+
+          <a class="recipe-card" data-cats="breakfast,mains" href="https://trafficlightcook.com/protein-rich-poha-a-savory-rice-flake-dish/" target="_blank" rel="noopener">
+            <div class="recipe-thumb">
+              <img src="assets/poha.jpg" alt="Protein-rich Poha (a savory rice flake dish)" loading="lazy" />
+              <span class="recipe-badge">High-Protein</span>
+              <button class="save-heart-btn" data-id="poha" type="button" aria-label="Save recipe" aria-pressed="false"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg></button>
+            </div>
+            <div class="recipe-body">
+              <h3>Protein-rich Poha (a savory rice flake dish)</h3>
+              <span class="recipe-meta">View Recipe &rarr;</span>
+            </div>
+          </a>
+
+          <a class="recipe-card" data-cats="mains" href="https://trafficlightcook.com/cilantro-ginger-dressing/" target="_blank" rel="noopener">
+            <div class="recipe-thumb">
+              <img src="assets/cilantro-dressing.jpg" alt="Cilantro-Ginger Dressing" loading="lazy" />
+              <span class="recipe-badge">Dressing</span>
+              <button class="save-heart-btn" data-id="cilantro-dressing" type="button" aria-label="Save recipe" aria-pressed="false"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg></button>
+            </div>
+            <div class="recipe-body">
+              <h3>Cilantro-Ginger Dressing</h3>
+              <span class="recipe-meta">View Recipe &rarr;</span>
+            </div>
+          </a>
+
+          <a class="recipe-card" data-cats="desserts" href="https://trafficlightcook.com/thai-sticky-rice-pudding-with-coconut-cream/" target="_blank" rel="noopener">
+            <div class="recipe-thumb">
+              <img src="assets/thai-pudding.jpg" alt="Thai Sticky Rice Pudding with Coconut Cream" loading="lazy" />
+              <span class="recipe-badge">Dessert</span>
+              <button class="save-heart-btn" data-id="thai-pudding" type="button" aria-label="Save recipe" aria-pressed="false"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg></button>
+            </div>
+            <div class="recipe-body">
+              <h3>Thai Sticky Rice Pudding with Coconut Cream</h3>
+              <span class="recipe-meta">View Recipe &rarr;</span>
+            </div>
+          </a>
+        </div>
+
+        <p class="empty-filter-msg" id="trending-empty" hidden>No matching trending recipe found — try clearing your search or <a class="inline-link" href="https://trafficlightcook.com/recipes/" target="_blank" rel="noopener">browse all recipes &rarr;</a></p>
+      </div>
+    </section>
+
+    <section class="newsletter-section" id="subscribe">
+      <div class="container">
+        <div class="newsletter-card">
+          <div>
+            <span class="script-accent">Living Energized</span>
+            <h2 class="heading" style="margin-top: 4px;">Get Weekly Plant-Based Recipes &amp; Tiny Health Habits</h2>
+            <p class="section-sub">Science-backed nutrition simplified in your kitchen — delivered straight to your inbox with zero spam.</p>
+          </div>
+          <form class="newsletter-form" id="newsletter-form">
+            <input type="email" required placeholder="Enter your email address..." aria-label="Email address for Traffic Light Cook newsletter" />
+            <button class="btn btn-primary" type="submit">Join Free &rarr;</button>
+            <div class="form-status" id="newsletter-status" hidden></div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-pad wellness-section" id="wellness">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">Nutrition &amp; Habits</span>
+            <h2 class="heading">Latest from the blog</h2>
+            <p class="section-sub">Science-backed nutrition guides and practical habits for everyday wellness.</p>
+          </div>
+          <a class="btn btn-outline" href="https://trafficlightcook.com/wellness/" target="_blank" rel="noopener">All Wellness Articles &rarr;</a>
+        </div>
+
+        <div class="blog-grid-4">
+          <a class="blog-card-v2" href="https://trafficlightcook.com/5-books-that-will-transform-your-health-forever/" target="_blank" rel="noopener">
+            <div class="blog-thumb-v2">
+              <img src="assets/blog-books-clean.jpg" alt="5 Books That Will Transform Your Health Forever" loading="lazy" />
+            </div>
+            <div class="blog-body-v2">
+              <div>
+                <div class="blog-meta-v2">
+                  <span class="blog-tag">Wellness</span>
+                  <span class="blog-read-time">5 min read</span>
+                </div>
+                <h3>5 Books That Will Transform Your Health Forever</h3>
+                <p>Essential nutrition and mindset reads to build lasting health habits from the inside out.</p>
+              </div>
+              <span class="recipe-meta">Read Article &rarr;</span>
+            </div>
+          </a>
+
+          <a class="blog-card-v2" href="https://trafficlightcook.com/trans-fat-how-to-avoid-the-silent-killer-in-your-food/" target="_blank" rel="noopener">
+            <div class="blog-thumb-v2">
+              <img src="assets/blog-transfat-clean.jpg" alt="Trans Fat: How to avoid the silent killer in your food" loading="lazy" />
+            </div>
+            <div class="blog-body-v2">
+              <div>
+                <div class="blog-meta-v2">
+                  <span class="blog-tag">Nutrition</span>
+                  <span class="blog-read-time">4 min read</span>
+                </div>
+                <h3>Trans Fat: How to avoid the silent killer in your food</h3>
+                <p>How to spot hidden trans fats on labels and swap in nourishing whole-food fats.</p>
+              </div>
+              <span class="recipe-meta">Read Article &rarr;</span>
+            </div>
+          </a>
+
+          <a class="blog-card-v2" href="https://trafficlightcook.com/how-to-measure-waistline-to-reveal-hidden-health-risks/" target="_blank" rel="noopener">
+            <div class="blog-thumb-v2">
+              <img src="assets/blog-waistline-clean.jpg" alt="How to Measure Waistline to Reveal Hidden Health Risks" loading="lazy" />
+            </div>
+            <div class="blog-body-v2">
+              <div>
+                <div class="blog-meta-v2">
+                  <span class="blog-tag">Health Habits</span>
+                  <span class="blog-read-time">3 min read</span>
+                </div>
+                <h3>How to Measure Waistline to Reveal Hidden Health Risks</h3>
+                <p>A simple at-home measurement guide to track metabolic health beyond just the scale.</p>
+              </div>
+              <span class="recipe-meta">Read Article &rarr;</span>
+            </div>
+          </a>
+
+          <a class="blog-card-v2" href="https://trafficlightcook.com/a-guide-to-different-types-of-oats-steel-cut-rolled-and-more/" target="_blank" rel="noopener">
+            <div class="blog-thumb-v2">
+              <img src="assets/blog-oats.jpg" alt="A Guide to Different Types of Oats: Steel Cut, Rolled, and More" loading="lazy" />
+            </div>
+            <div class="blog-body-v2">
+              <div>
+                <div class="blog-meta-v2">
+                  <span class="blog-tag">Ingredients</span>
+                  <span class="blog-read-time">6 min read</span>
+                </div>
+                <h3>A Guide to Different Types of Oats: Steel Cut, Rolled, and More</h3>
+                <p>Understand nutrition, texture, and cooking times for steel-cut, rolled, and quick oats.</p>
+              </div>
+              <span class="recipe-meta">Read Article &rarr;</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-pad about-section" id="about">
+      <div class="container about-grid">
+        <div class="about-portrait">
+          <img src="assets/garima.jpg" alt="Garima Goel Lal — Traffic Light Cook" loading="lazy" />
+        </div>
+        <div class="about-copy">
+          <span class="script-accent">Hello, I am Garima!</span>
+          <h2 class="heading" style="margin: 6px 0 14px;">About Garima...</h2>
+          <p>
+            Hello, I am Garima Goel Lal: a certified health and nutrition coach and women's hormone and mindset coach. TLC is all about <strong>LIVING ENERGIZED</strong>. Here, I demystify nutrition in your kitchen, share easy, healthy, plant-based global recipes, and help build tiny health habits.
+          </p>
+          <div class="about-highlights">
+            <span class="about-pill">Certified Health &amp; Nutrition Coach</span>
+            <span class="about-pill">Women's Hormone &amp; Mindset Coach</span>
+            <span class="about-pill">100% Plant-Based Global Recipes</span>
+          </div>
+          <a class="btn btn-light" href="https://trafficlightcook.com/about-traffic-light-cook/" target="_blank" rel="noopener">Learn more about me &rarr;</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-pad lunch-section" id="soups-mains">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">Wholesome Plates &amp; Bowls</span>
+            <h2 class="heading">Lunch, Dinner &amp; Nourishing Soups</h2>
+            <p class="section-sub">Find something comforting and energizing to make for lunch or dinner.</p>
+          </div>
+          <a class="btn btn-outline" href="https://trafficlightcook.com/lunch-or-dinner-recipes/" target="_blank" rel="noopener">See All Lunch/Dinner Recipes</a>
+        </div>
+
+        <div class="grid-4">
+          <a class="recipe-card" href="https://trafficlightcook.com/creamy-cauli-rice-white-bean-risotto/" target="_blank" rel="noopener">
+            <div class="recipe-thumb">
+              <img src="assets/cauli-risotto.jpg" alt="Creamy Cauli-rice & White Bean Risotto" loading="lazy" />
+              <span class="recipe-badge">Dinner</span>
+              <button class="save-heart-btn" data-id="cauli-risotto" type="button" aria-label="Save recipe" aria-pressed="false"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg></button>
+            </div>
+            <div class="recipe-body">
+              <h3>Creamy Cauli-rice &amp; White Bean Risotto</h3>
+              <span class="recipe-meta">View Recipe &rarr;</span>
+            </div>
+          </a>
+
+          <a class="recipe-card" href="https://trafficlightcook.com/butternut-squash-soup-with-kale-and-white-beans/" target="_blank" rel="noopener">
+            <div class="recipe-thumb">
+              <img src="assets/butternut-soup.jpg" alt="Butternut Squash Soup with Kale and White Beans" loading="lazy" />
+              <span class="recipe-badge">Nourishing Soup</span>
+              <button class="save-heart-btn" data-id="butternut-soup" type="button" aria-label="Save recipe" aria-pressed="false"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg></button>
+            </div>
+            <div class="recipe-body">
+              <h3>Butternut Squash Soup with Kale and White Beans</h3>
+              <span class="recipe-meta">View Recipe &rarr;</span>
+            </div>
+          </a>
+
+          <a class="recipe-card" href="https://trafficlightcook.com/nicoise-salad-vegan/" target="_blank" rel="noopener">
+            <div class="recipe-thumb">
+              <img src="assets/nicoise-salad.jpg" alt="Niçoise Salad (vegan)" loading="lazy" />
+              <span class="recipe-badge">Fresh Salad</span>
+              <button class="save-heart-btn" data-id="nicoise-salad" type="button" aria-label="Save recipe" aria-pressed="false"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg></button>
+            </div>
+            <div class="recipe-body">
+              <h3>Niçoise Salad (vegan)</h3>
+              <span class="recipe-meta">View Recipe &rarr;</span>
+            </div>
+          </a>
+
+          <a class="recipe-card" href="https://trafficlightcook.com/quinoa-adjuki-bean-burger-with-sweet-potato/" target="_blank" rel="noopener">
+            <div class="recipe-thumb">
+              <img src="assets/quinoa-burger.jpg" alt="Quinoa & Adjuki Bean Burger with Sweet Potato" loading="lazy" />
+              <span class="recipe-badge">High-Fiber</span>
+              <button class="save-heart-btn" data-id="quinoa-burger" type="button" aria-label="Save recipe" aria-pressed="false"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg></button>
+            </div>
+            <div class="recipe-body">
+              <h3>Quinoa &amp; Adjuki Bean Burger with Sweet Potato</h3>
+              <span class="recipe-meta">View Recipe &rarr;</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-pad desserts-section" id="desserts">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="script-accent">my favorite</span>
+            <h2 class="heading" style="margin-top: 4px;">Healthy Sugar-free Desserts and Energy balls/bars</h2>
+            <p class="section-sub">Naturally sweetened, guilt-free treats made with whole ingredients like black beans, sweet potato, sesame, and oats.</p>
+          </div>
+          <a class="btn btn-primary" href="https://trafficlightcook.com/recipes/" target="_blank" rel="noopener">See All Dessert Recipes &rarr;</a>
+        </div>
+
+        <div class="grid-4">
+          <a class="recipe-card" href="https://trafficlightcook.com/sesame-oat-energy-balls/" target="_blank" rel="noopener">
+            <div class="recipe-thumb">
+              <img src="assets/energy-balls.jpg" alt="Sesame & Oat Energy Balls" loading="lazy" />
+              <span class="recipe-badge">Energy Balls</span>
+              <button class="save-heart-btn" data-id="energy-balls" type="button" aria-label="Save recipe" aria-pressed="false"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg></button>
+            </div>
+            <div class="recipe-body">
+              <h3>Sesame &amp; Oat Energy Balls</h3>
+              <span class="recipe-meta">View Recipe &rarr;</span>
+            </div>
+          </a>
+
+          <a class="recipe-card" href="https://trafficlightcook.com/worlds-healthiest-and-best-black-bean-brownie/" target="_blank" rel="noopener">
+            <div class="recipe-thumb">
+              <img src="assets/black-bean-brownie.jpg" alt="World's Healthiest Black Bean Brownie" loading="lazy" />
+              <span class="recipe-badge">Sugar-Free</span>
+              <button class="save-heart-btn" data-id="black-bean-brownie" type="button" aria-label="Save recipe" aria-pressed="false"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg></button>
+            </div>
+            <div class="recipe-body">
+              <h3>World's Healthiest Black Bean Brownie</h3>
+              <span class="recipe-meta">View Recipe &rarr;</span>
+            </div>
+          </a>
+
+          <a class="recipe-card" href="https://trafficlightcook.com/sweet-potato-pudding/" target="_blank" rel="noopener">
+            <div class="recipe-thumb">
+              <img src="assets/sweet-potato-pudding.jpg" alt="Sweet Potato Pudding" loading="lazy" />
+              <span class="recipe-badge">Whole Food</span>
+              <button class="save-heart-btn" data-id="sweet-potato-pudding" type="button" aria-label="Save recipe" aria-pressed="false"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg></button>
+            </div>
+            <div class="recipe-body">
+              <h3>Sweet Potato Pudding</h3>
+              <span class="recipe-meta">View Recipe &rarr;</span>
+            </div>
+          </a>
+
+          <a class="recipe-card" href="https://trafficlightcook.com/creamy-chocolate-pudding/" target="_blank" rel="noopener">
+            <div class="recipe-thumb">
+              <img src="assets/choc-pudding.jpg" alt="Creamy Chocolate Pudding" loading="lazy" />
+              <span class="recipe-badge">Vegan</span>
+              <button class="save-heart-btn" data-id="choc-pudding" type="button" aria-label="Save recipe" aria-pressed="false"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg></button>
+            </div>
+            <div class="recipe-body">
+              <h3>Creamy Chocolate Pudding</h3>
+              <span class="recipe-meta">View Recipe &rarr;</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <a href="#top" class="footer-logo-wrap" aria-label="Traffic Light Cook Home">
+            <img class="footer-logo" src="assets/logo.png" alt="Traffic Light Cook" />
+          </a>
+          <p style="font-size: 0.9rem; margin: 0 0 12px;">Demystifying nutrition in your kitchen with easy, healthy, plant-based recipes and tiny health habits — Living Energized.</p>
+          <p style="font-size: 0.8rem; margin: 0;">As an Amazon Associate, I earn from qualifying purchases.</p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Recipes</h4>
+          <ul class="footer-links">
+            <li><a href="https://trafficlightcook.com/recipes/" target="_blank" rel="noopener">All Recipes</a></li>
+            <li><a href="https://trafficlightcook.com/breakfast-and-breads-recipes/" target="_blank" rel="noopener">Breakfast &amp; Breads</a></li>
+            <li><a href="https://trafficlightcook.com/lunch-or-dinner-recipes/" target="_blank" rel="noopener">Lunch or Dinner</a></li>
+            <li><a href="https://trafficlightcook.com/spring-recipes/" target="_blank" rel="noopener">Spring Recipes</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Wellness &amp; About</h4>
+          <ul class="footer-links">
+            <li><a href="https://trafficlightcook.com/wellness/" target="_blank" rel="noopener">Wellness Blog</a></li>
+            <li><a href="https://trafficlightcook.com/ingredients-page/" target="_blank" rel="noopener">Ingredients Guide</a></li>
+            <li><a href="https://trafficlightcook.com/about-traffic-light-cook/" target="_blank" rel="noopener">About Garima</a></li>
+            <li><a href="#subscribe">Subscribe Free</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Connect &amp; Legal</h4>
+          <ul class="footer-links">
+            <li><a href="https://www.facebook.com/trafficlightcook/" target="_blank" rel="noopener">Facebook</a></li>
+            <li><a href="https://www.instagram.com/trafficlightcook/" target="_blank" rel="noopener">Instagram</a></li>
+            <li><a href="https://www.pinterest.com/trafficlightcook/" target="_blank" rel="noopener">Pinterest</a></li>
+            <li><a href="https://trafficlightcook.com/privacy-policy/" target="_blank" rel="noopener">Privacy Policy</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>Copyright &copy; 2026 Traffic Light Cook (Garima Lal, LLC). All rights reserved.</span>
+        <span>Designed &amp; Developed by <a href="https://www.upwork.com/freelancers/~01d3c95e87fd461e4c" target="_blank" rel="noopener">Keyur Savsani</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="back-to-top" type="button" aria-label="Back to top">&#8593;</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
